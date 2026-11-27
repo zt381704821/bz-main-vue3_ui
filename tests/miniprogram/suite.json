@@ -1,0 +1,8 @@
+{
+  "pkg_list": [
+    {
+      "pkg": "cases.test_*",
+      "case_list": ["test_*"]
+    }
+  ]
+}

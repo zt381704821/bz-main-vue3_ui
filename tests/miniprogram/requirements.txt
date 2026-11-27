@@ -1,0 +1,5 @@
+# minium 官方推荐安装方式（会自动安装依赖，优先使用）：
+#   python -m pip install https://minitest.weixin.qq.com/minium/Python/dist/minium-latest.zip
+#
+# 无法访问官方地址时，可使用 PyPI 版本（Python 3.8+）：
+minium>=1.2.0

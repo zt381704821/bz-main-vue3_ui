@@ -1,0 +1,30 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+.DS_Store
+dist
+*.local
+
+# minium 自动化测试产物
+__pycache__/
+tests/miniprogram/configs/
+tests/miniprogram/outputs/
+tests/miniprogram/_probe/config.json
+tests/miniprogram/_probe/outputs/
+tests/miniprogram/_probe/project.private.config.json
+tests/miniprogram/.suite.retry.json
+
+# Editor directories and files
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

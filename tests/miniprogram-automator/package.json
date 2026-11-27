@@ -1,0 +1,12 @@
+{
+  "name": "ioe-mp-automator",
+  "private": true,
+  "version": "1.0.0",
+  "description": "IOE 小程序 UI 自动化（miniprogram-automator）",
+  "scripts": {
+    "probe": "node probe.js"
+  },
+  "dependencies": {
+    "miniprogram-automator": "^0.12.1"
+  }
+}

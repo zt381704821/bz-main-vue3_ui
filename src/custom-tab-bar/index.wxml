@@ -1,0 +1,24 @@
+<view class="glass-tabbar-shell">
+  <view class="glass-tabbar">
+    <view
+      wx:for="{{tabs}}"
+      wx:key="pagePath"
+      class="glass-tabbar__item {{selected === index ? 'glass-tabbar__item--active' : ''}}"
+      data-index="{{index}}"
+      hover-class="glass-tabbar__item--pressed"
+      hover-start-time="0"
+      hover-stay-time="80"
+      bindtap="switchTab"
+    >
+      <view class="glass-tabbar__icon-wrap">
+        <image
+          class="glass-tabbar__icon"
+          src="{{selected === index ? item.selectedIconPath : item.iconPath}}"
+          mode="aspectFit"
+        ></image>
+        <view wx:if="{{item.badgeText}}" class="glass-tabbar__badge">{{item.badgeText}}</view>
+      </view>
+      <text class="glass-tabbar__label">{{item.text}}</text>
+    </view>
+  </view>
+</view>

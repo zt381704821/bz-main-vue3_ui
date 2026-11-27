@@ -1,0 +1,16 @@
+{
+  "pkg_list": [
+    { "pkg": "cases.test_02_login_navigation", "case_list": ["test_01_staff_login_entry"] },
+    { "pkg": "cases.test_01_app_launch", "case_list": ["test_*"] },
+    { "pkg": "cases.test_03_staff_login_form", "case_list": ["test_*"] },
+    { "pkg": "cases.test_04_visitor_booking_form", "case_list": ["test_*"] },
+    { "pkg": "cases.test_05_companion_flow", "case_list": ["test_*"] },
+    { "pkg": "cases.test_06_tabbar_workbench", "case_list": ["test_*"] },
+    { "pkg": "cases.test_07_mine_subpages", "case_list": ["test_*"] },
+    { "pkg": "cases.test_08_record_pages", "case_list": ["test_*"] },
+    { "pkg": "cases.test_09_message_detail", "case_list": ["test_*"] },
+    { "pkg": "cases.test_10_booking_inputs", "case_list": ["test_*"] },
+    { "pkg": "cases.test_11_attendance_pages", "case_list": ["test_*"] },
+    { "pkg": "cases.staff_login_e2e", "case_list": ["test_*"] }
+  ]
+}

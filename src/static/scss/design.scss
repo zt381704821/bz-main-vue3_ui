@@ -1,0 +1,114 @@
+/* ============================================
+ * bz 小程序设计基座 —— 主色 #0B63CE
+ * 只提供变量与少量基础类，不改变任何页面结构
+ * ============================================ */
+
+page {
+  /* 品牌色阶 */
+  --brand: #0B63CE;
+  --brand-mid: #2396D8;
+  --brand-light: #4DA8E5;
+  --brand-dark: #084AA0;
+  --brand-soft: #E6F0FD;
+
+  /* 背景与容器 */
+  --bg: #F4F7FA;
+  --bg-white: #FFFFFF;
+  --bg-soft: #F7F9FC;
+  --bg-hover: #F0F3F8;
+  --glass: rgba(245, 250, 255, 0.78);
+  --glass-strong: rgba(248, 252, 255, 0.88);
+  --glass-solid: rgba(248, 252, 255, 0.96);
+  --glass-line: rgba(255, 255, 255, 0.72);
+
+  /* 文字层级 */
+  --text: #1A1D28;
+  --text-sub: #7A869A;
+  --text-weak: #B0B7C3;
+  --text-inverse: #FFFFFF;
+
+  /* 语义色 */
+  --success: #22C55E;
+  --success-soft: #E6F9EF;
+  --warning: #FF9800;
+  --warning-soft: #FFF4E5;
+  --danger: #FF5252;
+  --danger-soft: #FFEBEE;
+
+  /* 分割线 / 边框 */
+  --line: #EEF1F5;
+  --line-strong: #E1E7EF;
+
+  /* 圆角 / 阴影（规范：白色卡片圆角 16rpx + 轻阴影） */
+  --radius-card: 16rpx;
+  --radius-box: 12rpx;
+  --radius-lg: 20rpx;
+  --radius-xl: 24rpx;
+  --radius-pill: 999rpx;
+  --shadow-card: 0 2rpx 12rpx rgba(17, 45, 78, 0.06);
+  --shadow-brand: 0 8rpx 28rpx rgba(11, 99, 206, 0.18);
+  --shadow-pop: 0 12rpx 40rpx rgba(17, 45, 78, 0.12);
+}
+
+/* 通用：页面统一背景 */
+page {
+  background-color: #F4F7FA;
+}
+
+/* 通用卡片（页面可用，不强制） */
+.ux-card {
+  background: #FFFFFF;
+  border-radius: 20rpx;
+  box-shadow: 0 4rpx 20rpx rgba(17, 45, 78, 0.06);
+}
+
+/* 通用区块圆角+阴影（列表容器） */
+.ux-box {
+  background: #FFFFFF;
+  border-radius: 20rpx;
+  box-shadow: 0 2rpx 16rpx rgba(17, 45, 78, 0.05);
+}
+
+/* 通用主按钮 */
+.ux-btn-primary {
+  background: linear-gradient(135deg, #0B63CE, #4DA8E5);
+  color: #FFFFFF;
+  border-radius: 48rpx;
+  box-shadow: 0 8rpx 28rpx rgba(11, 99, 206, 0.24);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ux-btn-primary:active {
+  opacity: 0.86;
+  transform: scale(0.99);
+}
+
+/* 通用分割线 */
+.ux-divider {
+  height: 1rpx;
+  background: #EEF1F5;
+}
+
+/* 一级液态玻璃面：仅用于导航、主任务、TabBar 与浮层 */
+.ux-glass {
+  background: rgba(245, 250, 255, 0.78);
+  border: 1rpx solid rgba(255, 255, 255, 0.72);
+  box-shadow:
+    inset 0 2rpx 0 rgba(255, 255, 255, 0.64),
+    0 12rpx 36rpx rgba(17, 45, 78, 0.14);
+  -webkit-backdrop-filter: blur(20rpx) saturate(120%);
+  backdrop-filter: blur(20rpx) saturate(120%);
+}
+
+/* 低性能/不支持模糊时由高不透明背景保证可读性 */
+@supports not ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
+  .ux-glass {
+    background: rgba(248, 252, 255, 0.96);
+  }
+}
+
+.ux-safe-tabbar {
+  padding-bottom: calc(env(safe-area-inset-bottom) + 182rpx);
+}
